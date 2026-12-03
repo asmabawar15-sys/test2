@@ -1,22 +1,19 @@
-# Modeza Fashion Website
+MODEZA FASHION WEBSITE — GITHUB PAGES SETUP
 
-A responsive fashion-store landing page inspired by the reference image.
+IMPORTANT: Upload the FILES inside this ZIP, not the ZIP file itself.
 
-## Preview locally
-Open `index.html` in a web browser. An internet connection is needed for Google Fonts and the Unsplash fashion photos.
+1. Open https://github.com/new and create a PUBLIC repository named modeza-fashion.
+2. Open the new repository and choose Add file > Upload files.
+3. Extract this ZIP on your computer. Drag index.html and .nojekyll into GitHub's upload area. (README.md is optional.)
+4. Scroll down and click Commit changes.
+5. Open repository Settings > Pages.
+6. Under Build and deployment, choose Deploy from a branch.
+7. Select Branch: main and Folder: /(root), then click Save.
+8. Wait a few minutes and open:
+   https://YOUR-GITHUB-USERNAME.github.io/modeza-fashion/
 
-## Publish free with GitHub Pages
-1. Sign in to GitHub and create a **new public repository** (for example, `modeza-fashion`).
-2. Upload `index.html` from this folder to the repository's main/root folder.
-3. Open the repository's **Settings** → **Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait a minute or two. GitHub will show your website address, usually:
-   `https://YOUR-USERNAME.github.io/modeza-fashion/`
+Replace YOUR-GITHUB-USERNAME with your actual GitHub username.
 
-## Customize
-- Change the store name by searching for `Modeza` in `index.html`.
-- Replace the Unsplash image URLs in the `<img>` tags with your own image URLs.
-- Update product names, prices, links, and contact email before publishing.
+If you get a 404 page: confirm that index.html is directly visible on the repository's main page (not inside another folder), confirm Pages is set to main / (root), and wait 2–5 minutes after saving.
 
-This is a front-end demo. The search and shopping-bag icons show demo messages; checkout, inventory, and payment processing are not connected.
+This is a static fashion storefront design. Product search, cart, checkout and payments are demo-only and are not connected to a store or payment provider.
